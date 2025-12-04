@@ -22,7 +22,7 @@ const PickupCounter: React.FC<PickupCounterProps> = ({ orders, onMarkAsCompleted
                     <div>
                         <div className="flex justify-between items-start mb-4">
                             <div>
-                                <h3 className="text-2xl font-bold text-dark-text">{order.customerName}</h3>
+                                <h3 className="text-2xl font-bold text-gray-900">{order.customerName}</h3>
                                 <p className="text-sm text-gray-500 font-mono">{order.id}</p>
                             </div>
                             <div className={`px-4 py-1 text-sm font-bold text-white rounded-full ${order.isPaid ? 'bg-green-500' : 'bg-red-500'}`}>

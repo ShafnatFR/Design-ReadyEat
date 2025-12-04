@@ -39,7 +39,7 @@ const CartSidebar: React.FC<CartSidebarProps> = ({ cart, onUpdateQuantity, onPro
           <div className="flex justify-between"><span>Subtotal</span><span>{formatRupiah(subtotal)}</span></div>
           <div className="flex justify-between"><span>Shipping</span><span>{formatRupiah(shipping)}</span></div>
           <div className="flex justify-between font-bold text-lg text-gray-800"><span>Total</span><span>{formatRupiah(total)}</span></div>
-          <button onClick={onProceedToPayment} className="w-full bg-dark-text text-white py-3 rounded-lg mt-4 font-semibold hover:bg-gray-800 transition-colors text-lg">Proceed to Payment</button>
+          <button onClick={onProceedToPayment} className="w-full bg-gray-900 text-white py-3 rounded-lg mt-4 font-semibold hover:bg-gray-800 transition-colors text-lg">Proceed to Payment</button>
         </div>
       )}
     </aside>

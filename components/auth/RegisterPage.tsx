@@ -26,7 +26,7 @@ const RegisterPage: React.FC<RegisterPageProps> = ({ onNavigate }) => {
           <div className="flex items-center h-5"><input id="terms" name="terms" type="checkbox" className="h-4 w-4 text-primary focus:ring-primary border-gray-300 rounded"/></div>
           <div className="ml-3 text-sm"><label htmlFor="terms" className="font-medium text-gray-700">I agree to the{' '}<a href="#" className="text-primary hover:text-orange-700">Terms and Conditions</a></label></div>
         </div>
-        <div><button type="submit" className="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-dark-text hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-dark-text">Create account</button></div>
+        <div><button type="submit" className="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-gray-900 hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900">Create account</button></div>
       </form>
        <p className="mt-6 text-center text-sm text-gray-600">Already have an account?{' '}<a href="#" onClick={(e) => { e.preventDefault(); onNavigate('login'); }} className="font-medium text-primary hover:text-orange-700">Sign in</a></p>
     </AuthLayout>

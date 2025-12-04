@@ -54,7 +54,7 @@ const PaymentModal: React.FC<PaymentModalProps> = ({ isOpen, onClose, onConfirm,
           <button
             type="button"
             onClick={onConfirm}
-            className="px-6 py-2 rounded-md text-sm font-semibold bg-dark-text text-white hover:bg-gray-800 transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-dark-text"
+            className="px-6 py-2 rounded-md text-sm font-semibold bg-gray-900 text-white hover:bg-gray-800 transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900"
           >
             Confirm
           </button>

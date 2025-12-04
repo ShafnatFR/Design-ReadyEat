@@ -18,7 +18,7 @@ const LandingHeader: React.FC<LandingHeaderProps> = ({ onNavigate }) => (
           <a href="#" className="text-gray-600 hover:text-primary transition-colors">Blog</a>
         </nav>
         <div>
-          <button onClick={() => onNavigate('login')} className="hidden sm:inline-block bg-secondary text-dark-text font-semibold px-5 py-2 rounded-md hover:bg-amber-500 transition-colors">SIGN IN</button>
+          <button onClick={() => onNavigate('login')} className="hidden sm:inline-block bg-secondary text-gray-900 font-semibold px-5 py-2 rounded-md hover:bg-amber-500 transition-colors">SIGN IN</button>
         </div>
       </div>
     </div>

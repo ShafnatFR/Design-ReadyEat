@@ -108,7 +108,7 @@ const AdminPage: React.FC<AdminPageProps> = ({ onNavigate, products, onProductUp
             <AdminHeader onNavigate={onNavigate} />
             <main className="container mx-auto p-4 sm:p-6 lg:p-8 print:p-0">
                 <div className="print:hidden">
-                    <h2 className="text-3xl font-bold text-dark-text mb-6">Dashboard</h2>
+                    <h2 className="text-3xl font-bold text-gray-900 mb-6">Dashboard</h2>
                     <div className="border-b border-gray-200 mb-6">
                         <nav className="-mb-px flex space-x-8" aria-label="Tabs">
                             <button onClick={() => setActiveTab('verification')} className={`whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm ${activeTab === 'verification' ? 'border-primary text-primary' : 'border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300'}`}>Verifikasi Pesanan</button>
@@ -125,12 +125,12 @@ const AdminPage: React.FC<AdminPageProps> = ({ onNavigate, products, onProductUp
                             { (['Pending Verification', 'Preparing', 'Ready for Pickup', 'Completed'] as OrderStatus[]).map(status => (
                                 <div key={status} className="bg-white p-6 rounded-lg shadow-md">
                                     <h3 className="text-lg font-semibold text-gray-600">{status}</h3>
-                                    <p className="text-3xl font-bold text-dark-text mt-2">{orderSummary[status] || 0}</p>
+                                    <p className="text-3xl font-bold text-gray-900 mt-2">{orderSummary[status] || 0}</p>
                                 </div>
                             ))}
                         </div>
                         <div className="bg-white rounded-lg shadow-md overflow-x-auto">
-                           <div className="p-4 border-b"><h3 className="text-xl font-bold text-dark-text">Pesanan Perlu Verifikasi</h3></div>
+                           <div className="p-4 border-b"><h3 className="text-xl font-bold text-gray-900">Pesanan Perlu Verifikasi</h3></div>
                             <table className="w-full text-left">
                                 <thead className="bg-gray-50 text-gray-500 uppercase text-xs tracking-wider">
                                   <tr>
@@ -169,7 +169,7 @@ const AdminPage: React.FC<AdminPageProps> = ({ onNavigate, products, onProductUp
                      <div className="bg-white rounded-lg shadow-md overflow-x-auto" id="production-recap">
                         <div className="p-4 border-b flex justify-between items-center print:hidden">
                             <div>
-                                <h3 className="text-xl font-bold text-dark-text">Rekap Produksi Harian</h3>
+                                <h3 className="text-xl font-bold text-gray-900">Rekap Produksi Harian</h3>
                                 <p className="text-sm text-gray-500">Menampilkan rekap untuk pesanan yang sudah terverifikasi.</p>
                             </div>
                             <div className="flex items-center gap-4">
@@ -207,7 +207,7 @@ const AdminPage: React.FC<AdminPageProps> = ({ onNavigate, products, onProductUp
                 {activeTab === 'products' && (
                     <div className="bg-white rounded-lg shadow-md overflow-x-auto print:hidden">
                         <div className="p-4 border-b flex justify-between items-center">
-                            <h3 className="text-xl font-bold text-dark-text">Product Management</h3>
+                            <h3 className="text-xl font-bold text-gray-900">Product Management</h3>
                             <button onClick={() => handleOpenEditModal(null)} className="bg-primary text-white px-4 py-2 rounded-md font-semibold hover:bg-orange-600">Add New Product</button>
                         </div>
                         <table className="w-full text-left">

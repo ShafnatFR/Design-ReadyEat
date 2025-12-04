@@ -27,7 +27,7 @@ const AboutUsPage: React.FC<AboutUsPageProps> = ({ onNavigate }) => {
             <main>
                 <section className="bg-gray-50 py-20 text-center">
                     <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-                        <h1 className="text-5xl font-extrabold text-dark-text">About ReadyEat</h1>
+                        <h1 className="text-5xl font-extrabold text-gray-900">About ReadyEat</h1>
                         <p className="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">Your favorite meals, ready to eat, delivered right to your door.</p>
                     </div>
                 </section>
@@ -36,7 +36,7 @@ const AboutUsPage: React.FC<AboutUsPageProps> = ({ onNavigate }) => {
                     <div className="container mx-auto px-4 sm:px-6 lg:px-8">
                         <div className="grid md:grid-cols-2 gap-12 items-center">
                             <div>
-                                <h2 className="text-3xl font-bold text-dark-text mb-4">Our Story</h2>
+                                <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Story</h2>
                                 <p className="text-gray-600 leading-relaxed">
                                     ReadyEat was founded in 2023 with a simple mission: to make delicious, high-quality food accessible to everyone. We believe that a great meal can bring people together and create lasting memories. Our team of talented chefs and dedicated staff work tirelessly to craft meals that are not only tasty but also made with love and care. From our kitchen to your table, we are committed to providing an exceptional dining experience.
                                 </p>
@@ -50,7 +50,7 @@ const AboutUsPage: React.FC<AboutUsPageProps> = ({ onNavigate }) => {
                 
                 <section className="bg-gray-50 py-20">
                     <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                        <h2 className="text-3xl font-bold text-dark-text mb-12">Our Values</h2>
+                        <h2 className="text-3xl font-bold text-gray-900 mb-12">Our Values</h2>
                         <div className="grid md:grid-cols-3 gap-8">
                             {values.map(value => (
                                 <div key={value.title} className="p-8 bg-white rounded-lg shadow-md">
@@ -64,7 +64,7 @@ const AboutUsPage: React.FC<AboutUsPageProps> = ({ onNavigate }) => {
 
                 <section className="py-20 text-center">
                     <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-                        <h2 className="text-3xl font-bold text-dark-text mb-12">Meet Our Team</h2>
+                        <h2 className="text-3xl font-bold text-gray-900 mb-12">Meet Our Team</h2>
                         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
                             {teamMembers.map(member => (
                                 <div key={member.name}>

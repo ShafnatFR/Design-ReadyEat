@@ -16,7 +16,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => (
                     <p className="text-orange-100 text-lg max-w-md mx-auto md:mx-0">{heroProduct.description}</p>
                     <div className="flex items-baseline space-x-4 justify-center md:justify-start"><span className="text-5xl font-bold">{formatRupiah(heroProduct.price)}</span></div>
                     <div className="pt-4 flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
-                        <button onClick={() => onNavigate('listing')} className="bg-secondary text-dark-text px-8 py-4 rounded-md text-lg font-bold hover:bg-amber-300 transition-transform hover:scale-105 shadow-xl hover:shadow-2xl">ORDER NOW</button>
+                        <button onClick={() => onNavigate('listing')} className="bg-secondary text-gray-900 px-8 py-4 rounded-md text-lg font-bold hover:bg-amber-300 transition-transform hover:scale-105 shadow-xl hover:shadow-2xl">ORDER NOW</button>
                         <div className="bg-white/30 backdrop-blur-sm p-3 rounded-xl shadow-lg flex items-center space-x-3">
                             <img src={heroProduct.imageUrl} alt={heroProduct.name} className="w-12 h-12 rounded-lg object-cover flex-shrink-0" />
                             <div>

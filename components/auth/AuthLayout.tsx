@@ -20,7 +20,7 @@ const AuthLayout: React.FC<AuthLayoutProps> = ({ children, title, onNavigate }) 
                 </div>
                 <span className="text-3xl font-bold text-gray-800">ReadyEat</span>
             </a>
-            <h2 className="mt-6 text-center text-3xl font-extrabold text-dark-text">
+            <h2 className="mt-6 text-center text-3xl font-extrabold text-gray-900">
                 {title}
             </h2>
         </div>

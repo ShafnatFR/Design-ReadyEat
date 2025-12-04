@@ -20,7 +20,7 @@ const BestProductSection: React.FC<BestProductSectionProps> = ({onNavigate}) => 
                     </div>
                 ))}
             </div>
-            <div className="mt-12"><button onClick={() => onNavigate('listing')} className="bg-secondary text-dark px-8 py-3 rounded-md text-lg font-bold hover:bg-amber-500 transition-colors shadow-md">Load More</button></div>
+            <div className="mt-12"><button onClick={() => onNavigate('listing')} className="bg-secondary text-gray-900 px-8 py-3 rounded-md text-lg font-bold hover:bg-amber-500 transition-colors shadow-md">Load More</button></div>
         </div>
     </section>
 );
